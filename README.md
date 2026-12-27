@@ -24,7 +24,7 @@ I learn through hands-on experience, enjoy solving challenging problems, and bui
 | `● SHIPPED` | **[NIGHTHAWK OS](https://github.com/sbdhkfl/NIGHTHAWK-OS-RELEASE)** | My own Linux-based security OS for the Orange Pi Zero 3 (ARM64), plus **SHADOW**, a privacy edition for x86_64 with a fail-closed IP leak guard. |
 | `● BUILDING` | **[JARVIS](https://github.com/sbdhkfl/JARVIS)** | Personal AI assistant backend: capability routing, durable runs, token streaming, SQLite persistence and multi-provider adapters. |
 | `● SHIPPED` | **[APEX](https://github.com/sbdhkfl/APEX)** | Local-first AI specialization platform for Windows — Electron + Ollama, 8 engines, 9 specialties, approval-gated tools, benchmarks, optional LoRA. Zero telemetry. |
-| `● ALWAYS ON` | **[The Lab](https://github.com/sbdhkfl?tab=repositories)** | Orange Pi + ESP32 hardware builds and zero-dependency AI/LLM tooling, shipped in public. |
+| `● ACTIVE` | **[The Lab](https://github.com/sbdhkfl?tab=repositories)** | Orange Pi + ESP32 hardware builds and zero-dependency AI/LLM tooling, shipped in public. |
 
 ## `$ ls ./featured_builds`
 
