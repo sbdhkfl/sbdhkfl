@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="258" viewBox="0 0 480 258" role="img" aria-label="APEX — PROJECT_03 // LOCAL-FIRST AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1320"/>
+      <stop offset="1" stop-color="#060a12"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.9" cy="0" r="0.8">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="1" r="0.7">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#7dd3fc" stroke-opacity=".055"/>
+    </pattern>
+    <clipPath id="clip"><rect x="0.75" y="0.75" width="478.5" height="256.5" rx="17"/></clipPath>
+    <filter id="glowFilter" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="478.5" height="256.5" rx="17" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="478.5" height="256.5" rx="17" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="478.5" height="256.5" rx="17" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="478.5" height="256.5" rx="17" fill="url(#grid)"/>
+
+  <g clip-path="url(#clip)">
+    <rect x="-90" y="0" width="90" height="2" fill="#a78bfa" opacity=".9">
+      <animate attributeName="x" values="-90;480" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="0" y="1" width="480" height="1" fill="#a78bfa" fill-opacity=".22"/>
+  </g>
+
+  <rect x="0.75" y="0.75" width="478.5" height="256.5" rx="17" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="478.5" height="256.5" rx="17" fill="none" stroke="#a78bfa" stroke-opacity=".2" stroke-width="1"/>
+
+  <!-- kicker -->
+  <circle cx="27" cy="31" r="3" fill="#a78bfa" filter="url(#glowFilter)"/>
+  <text x="38" y="35" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.8" fill="#a78bfa">PROJECT_03 // LOCAL-FIRST AI</text>
+
+  <!-- status pill -->
+  <g>
+    <rect x="381" y="19" width="75" height="24" rx="12" fill="#0a101b" stroke="#a78bfa" stroke-opacity=".7"/>
+    <circle cx="395" cy="31" r="3.2" fill="#a78bfa">
+      <animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="442" y="35" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1.2" fill="#a78bfa">v1.0.0</text>
+  </g>
+
+  <!-- title -->
+  <text x="24" y="82" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="27" font-weight="700" letter-spacing="0.4" fill="#f8fafc">APEX</text>
+  <line x1="24" y1="94" x2="456" y2="94" stroke="#a78bfa" stroke-opacity=".22" stroke-width="1"/>
+
+  <!-- description -->
+  <g>
+    <text x="24" y="112" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#9fb0c7">Adaptive Performance Enhancement eXecution — local-first</text>
+    <text x="24" y="129" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#9fb0c7">AI specialization for Windows. Electron + Ollama with 8</text>
+    <text x="24" y="146" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#9fb0c7">engines, 9 specialties, approval-gated tools, benchmarks</text>
+    <text x="24" y="163" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#9fb0c7">and optional LoRA. No telemetry, no paid APIs.</text>
+  </g>
+
+  <!-- tags -->
+  <g>
+    <rect x="24" y="184" width="72" height="24" rx="6" fill="#a78bfa" fill-opacity=".09" stroke="#a78bfa" stroke-opacity=".32"/><text x="60" y="200" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#cbd5e1">Electron</text>
+    <rect x="103" y="184" width="59" height="24" rx="6" fill="#a78bfa" fill-opacity=".09" stroke="#a78bfa" stroke-opacity=".32"/><text x="132.5" y="200" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#cbd5e1">Ollama</text>
+    <rect x="169" y="184" width="91" height="24" rx="6" fill="#a78bfa" fill-opacity=".09" stroke="#a78bfa" stroke-opacity=".32"/><text x="214.5" y="200" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#cbd5e1">Electron 39</text>
+    <rect x="267" y="184" width="39" height="24" rx="6" fill="#a78bfa" fill-opacity=".09" stroke="#a78bfa" stroke-opacity=".32"/><text x="286.5" y="200" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#cbd5e1">RAG</text>
+    <rect x="313" y="184" width="46" height="24" rx="6" fill="#a78bfa" fill-opacity=".09" stroke="#a78bfa" stroke-opacity=".32"/><text x="336" y="200" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#cbd5e1">LoRA</text>
+  </g>
+
+  <!-- footer -->
+  <line x1="24" y1="220" x2="456" y2="220" stroke="#1e293b" stroke-width="1"/>
+  <text x="24" y="241" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#a78bfa">github.com/sbdhkfl/APEX</text>
+  <text x="456" y="241" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#64748b">LOCAL // 03</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="258" viewBox="0 0 480 258" role="img" aria-label="CRAWLHALO — PROJECT_04 // LIVE PRODUCT">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1320"/>
+      <stop offset="1" stop-color="#060a12"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.9" cy="0" r="0.8">
+      <stop offset="0" stop-color="#c8f560" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#c8f560" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="1" r="0.7">
+      <stop offset="0" stop-color="#f7931a" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#f7931a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#7dd3fc" stroke-opacity=".055"/>
+    </pattern>
+    <clipPath id="clip"><rect x="0.75" y="0.75" width="478.5" height="256.5" rx="17"/></clipPath>
+    <filter id="glowFilter" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="478.5" height="256.5" rx="17" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="478.5" height="256.5" rx="17" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="478.5" height="256.5" rx="17" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="478.5" height="256.5" rx="17" fill="url(#grid)"/>
+
+  <g clip-path="url(#clip)">
+    <rect x="-90" y="0" width="90" height="2" fill="#c8f560" opacity=".9">
+      <animate attributeName="x" values="-90;480" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="0" y="1" width="480" height="1" fill="#c8f560" fill-opacity=".22"/>
+  </g>
+
+  <rect x="0.75" y="0.75" width="478.5" height="256.5" rx="17" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="478.5" height="256.5" rx="17" fill="none" stroke="#c8f560" stroke-opacity=".2" stroke-width="1"/>
+
+  <!-- kicker -->
+  <circle cx="27" cy="31" r="3" fill="#c8f560" filter="url(#glowFilter)"/>
+  <text x="38" y="35" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.8" fill="#c8f560">PROJECT_04 // LIVE PRODUCT</text>
+
+  <!-- status pill -->
+  <g>
+    <rect x="394" y="19" width="62" height="24" rx="12" fill="#0a101b" stroke="#c8f560" stroke-opacity=".7"/>
+    <circle cx="408" cy="31" r="3.2" fill="#c8f560">
+      <animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="442" y="35" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1.2" fill="#c8f560">LIVE</text>
+  </g>
+
+  <!-- title -->
+  <text x="24" y="82" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="27" font-weight="700" letter-spacing="0.4" fill="#f8fafc">CRAWLHALO</text>
+  <line x1="24" y1="94" x2="456" y2="94" stroke="#c8f560" stroke-opacity=".22" stroke-width="1"/>
+
+  <!-- description -->
+  <g>
+    <text x="24" y="112" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#9fb0c7">Pay-once technical SEO crawler: 42 checks, up to 1,000</text>
+    <text x="24" y="129" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#9fb0c7">pages, white-label reports and Bitcoin-verified lifetime</text>
+    <text x="24" y="146" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#9fb0c7">licences. Free 5-page scan, one-time pricing from $29 —</text>
+    <text x="24" y="163" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#9fb0c7">designed, built and shipped end to end.</text>
+  </g>
+
+  <!-- tags -->
+  <g>
+    <rect x="24" y="184" width="85" height="24" rx="6" fill="#c8f560" fill-opacity=".09" stroke="#c8f560" stroke-opacity=".32"/><text x="66.5" y="200" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#cbd5e1">JavaScript</text>
+    <rect x="116" y="184" width="136" height="24" rx="6" fill="#c8f560" fill-opacity=".09" stroke="#c8f560" stroke-opacity=".32"/><text x="184" y="200" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#cbd5e1">Cloudflare Workers</text>
+    <rect x="259" y="184" width="33" height="24" rx="6" fill="#c8f560" fill-opacity=".09" stroke="#c8f560" stroke-opacity=".32"/><text x="275.5" y="200" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#cbd5e1">D1</text>
+    <rect x="299" y="184" width="65" height="24" rx="6" fill="#c8f560" fill-opacity=".09" stroke="#c8f560" stroke-opacity=".32"/><text x="331.5" y="200" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#cbd5e1">Bitcoin</text>
+  </g>
+
+  <!-- footer -->
+  <line x1="24" y1="220" x2="456" y2="220" stroke="#1e293b" stroke-width="1"/>
+  <text x="24" y="241" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#c8f560">sbdhkfl.github.io/crawlhalo  ↗</text>
+  <text x="456" y="241" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#64748b">LIVE // 04</text>
+</svg>
