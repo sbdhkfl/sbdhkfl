@@ -148,7 +148,7 @@ card({
   kicker: 'PROJECT_02 // AI COCKPIT',
   title: 'JARVIS',
   status: 'v2.0.0',
-  desc: 'Local-first AI cockpit (Mark VII): agent workspace, RAG answers with citations, memory vault, automations, artifacts, approval-gated tools, model compare and a single-file cockpit. 337 tests passing.',
+  desc: 'Local-first AI cockpit (Mark VII): agent workspace, RAG answers with citations, memory vault, automations, artifacts, approval-gated tools, model compare and a single-file cockpit. 344 tests passing.',
   tags: ['Python', 'FastAPI', 'SQLite', 'SSE', 'Agents'],
   url: 'github.com/sbdhkfl/JARVIS',
   urlNote: 'AI // 02',

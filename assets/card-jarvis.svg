@@ -59,7 +59,7 @@
     <text x="24" y="112" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#9fb0c7">Local-first AI cockpit (Mark VII): agent workspace, RAG</text>
     <text x="24" y="129" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#9fb0c7">answers with citations, memory vault, automations,</text>
     <text x="24" y="146" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#9fb0c7">artifacts, approval-gated tools, model compare and a</text>
-    <text x="24" y="163" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#9fb0c7">single-file cockpit. 337 tests passing.</text>
+    <text x="24" y="163" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#9fb0c7">single-file cockpit. 344 tests passing.</text>
   </g>
 
   <!-- tags -->
