@@ -145,13 +145,14 @@ card({
   file: 'card-jarvis.svg',
   accent: '#38bdf8',
   accent2: '#818cf8',
-  kicker: 'PROJECT_02 // AI ASSISTANT',
+  kicker: 'PROJECT_02 // AI COCKPIT',
   title: 'JARVIS',
-  status: 'BUILDING',
-  desc: 'Personal AI assistant backend — capability routing, durable runs, token streaming, SQLite persistence and provider adapters for NVIDIA, Gemini, Ollama, LM Studio, vLLM, OpenRouter and OpenAI-compatible endpoints.',
-  tags: ['Python', 'FastAPI', 'WebSockets', 'SQLite'],
+  status: 'v2.0.0',
+  desc: 'Local-first AI cockpit (Mark VII): agent workspace, RAG answers with citations, memory vault, automations, artifacts, approval-gated tools, model compare and a single-file cockpit. 337 tests passing.',
+  tags: ['Python', 'FastAPI', 'SQLite', 'SSE', 'Agents'],
   url: 'github.com/sbdhkfl/JARVIS',
   urlNote: 'AI // 02',
+  live: true,
 });
 
 card({

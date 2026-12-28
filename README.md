@@ -22,7 +22,7 @@ I learn through hands-on experience, enjoy solving challenging problems, and bui
 | :--- | :--- | :--- |
 | `● LIVE` | **[CrawlHalo](https://sbdhkfl.github.io/crawlhalo/)** · [`src`](https://github.com/sbdhkfl/crawlhalo) | Pay-once technical SEO crawler: 42 checks, up to 1,000 pages, white-label reports and Bitcoin-verified lifetime licences. Free 5-page scan. |
 | `● SHIPPED` | **[NIGHTHAWK OS](https://github.com/sbdhkfl/NIGHTHAWK-OS-RELEASE)** | My own Linux-based security OS for the Orange Pi Zero 3 (ARM64), plus **SHADOW**, a privacy edition for x86_64 with a fail-closed IP leak guard. |
-| `● BUILDING` | **[JARVIS](https://github.com/sbdhkfl/JARVIS)** | Personal AI assistant backend: capability routing, durable runs, token streaming, SQLite persistence and multi-provider adapters. |
+| `● SHIPPED` | **[JARVIS](https://github.com/sbdhkfl/JARVIS)** · [`v2.0.0`](https://github.com/sbdhkfl/JARVIS/releases/tag/v2.0.0) | Local-first AI cockpit (**Mark VII**): agent workspace, RAG answers with citations, Memory Vault, automations, artifacts, approval-gated tools, model compare and a single-file zero-build cockpit. 337 tests passing. |
 | `● SHIPPED` | **[APEX](https://github.com/sbdhkfl/APEX)** | Local-first AI specialization platform for Windows — Electron + Ollama, 8 engines, 9 specialties, approval-gated tools, benchmarks, optional LoRA. Zero telemetry. |
 | `● ACTIVE` | **[The Lab](https://github.com/sbdhkfl?tab=repositories)** | Orange Pi + ESP32 hardware builds and zero-dependency AI/LLM tooling, shipped in public. |
 
@@ -38,7 +38,7 @@ I learn through hands-on experience, enjoy solving challenging problems, and bui
       <a href="https://github.com/sbdhkfl/NIGHTHAWK-OS-RELEASE"><img src="assets/card-nighthawk.svg" width="100%" alt="NIGHTHAWK OS — Linux-based cybersecurity OS for Orange Pi Zero 3 and SHADOW privacy edition for x86_64"></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sbdhkfl/JARVIS"><img src="assets/card-jarvis.svg" width="100%" alt="JARVIS — personal AI assistant backend in Python and FastAPI"></a>
+      <a href="https://github.com/sbdhkfl/JARVIS"><img src="assets/card-jarvis.svg" width="100%" alt="JARVIS v2.0.0 Mark VII — local-first AI cockpit with agents, RAG citations, memory vault, automations, artifacts and approval-gated tools"></a>
     </td>
   </tr>
   <tr>
